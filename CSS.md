@@ -1,5 +1,9 @@
 ![](https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-css/sta-je-css.png)
 
+
+***
+
+
 CSS, que significa "Cascading Style Sheets" o Hojas de Estilo en Cascada en español, es un lenguaje de diseño utilizado en el desarrollo web para controlar la apariencia y el formato de un sitio web. En pocas palabras, CSS define cómo se ven los elementos HTML en una página.
 
 El objetivo principal de CSS es separar el contenido de un sitio web de su presentación visual. Mientras que HTML se utiliza para estructurar y organizar el contenido de una página, CSS se encarga de establecer el aspecto visual de esos elementos. Esta separación entre el contenido y el diseño permite a los desarrolladores tener un mayor control y flexibilidad sobre el estilo y diseño de sus sitios web.
